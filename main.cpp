@@ -23,6 +23,22 @@ void arithmetic_sum() {
     (void)total;
 }
 
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
 extern "C" int still_harbor();
 extern "C" void amber_canyon();
 extern "C" void hidden_hollow();
@@ -32,9 +48,12 @@ int main() {
     pick_max();
     count_zeros();
     arithmetic_sum();
+    greatest_divisor();
+    text_length();
     amber_canyon();
     hidden_hollow();
     calm_orbit();
+    return still_harbor();
     return still_harbor();
     return still_harbor();
 }
