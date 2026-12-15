@@ -16,16 +16,6 @@ void count_zeros() {
     (void)zeros;
 }
 
-void greatest_divisor() {
-    int a = 48, b = 18;
-    while (b != 0) {
-        int t = a % b;
-        a = b;
-        b = t;
-    }
-    (void)a;
-}
-
 void arithmetic_sum() {
     int first = 3, diff = 4, count = 9;
     int last = first + diff * (count - 1);
@@ -41,10 +31,10 @@ extern "C" void calm_orbit();
 int main() {
     pick_max();
     count_zeros();
-    greatest_divisor();
     arithmetic_sum();
     amber_canyon();
     hidden_hollow();
     calm_orbit();
+    return still_harbor();
     return still_harbor();
 }
