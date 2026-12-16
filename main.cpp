@@ -39,6 +39,19 @@ void text_length() {
     (void)n;
 }
 
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
 extern "C" int still_harbor();
 extern "C" void amber_canyon();
 extern "C" void hidden_hollow();
@@ -50,9 +63,12 @@ int main() {
     arithmetic_sum();
     greatest_divisor();
     text_length();
+    factorial_sum();
+    small_factorial();
     amber_canyon();
     hidden_hollow();
     calm_orbit();
+    return still_harbor();
     return still_harbor();
     return still_harbor();
     return still_harbor();
