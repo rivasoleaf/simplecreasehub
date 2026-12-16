@@ -1,14 +1,6 @@
 #include <string>
 #include <vector>
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -21,16 +13,6 @@ void arithmetic_sum() {
     int last = first + diff * (count - 1);
     int total = (first + last) * count / 2;
     (void)total;
-}
-
-void greatest_divisor() {
-    int a = 48, b = 18;
-    while (b != 0) {
-        int t = a % b;
-        a = b;
-        b = t;
-    }
-    (void)a;
 }
 
 void text_length() {
@@ -51,15 +33,14 @@ extern "C" void hidden_hollow();
 extern "C" void calm_orbit();
 
 int main() {
-    pick_max();
     count_zeros();
     arithmetic_sum();
-    greatest_divisor();
     text_length();
     small_factorial();
     amber_canyon();
     hidden_hollow();
     calm_orbit();
+    return still_harbor();
     return still_harbor();
     return still_harbor();
     return still_harbor();
