@@ -8,13 +8,6 @@ void count_zeros() {
     (void)zeros;
 }
 
-void arithmetic_sum() {
-    int first = 3, diff = 4, count = 9;
-    int last = first + diff * (count - 1);
-    int total = (first + last) * count / 2;
-    (void)total;
-}
-
 void generate_isbn10_check_character() {
     std::string first_nine = "030640615";
     int weighted = 0;
@@ -35,7 +28,6 @@ extern "C" void calm_orbit();
 
 int main() {
     count_zeros();
-    arithmetic_sum();
     generate_isbn10_check_character();
     amber_canyon();
     hidden_hollow();
